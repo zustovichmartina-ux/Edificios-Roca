@@ -1,0 +1,13 @@
+{
+  "name": "edificio-roca",
+  "private": true,
+  "description": "App de gestión de Edificio Roca 3170 S.A. (Estudio Contable H Trujillo & Asoc.)",
+  "type": "module",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "test": "node --test lib/roca.test.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  }
+}
